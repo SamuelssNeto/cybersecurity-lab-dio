@@ -1,0 +1,47 @@
+# Build e cache de documentação (MkDocs / Zensical / Material)
+site/
+.cache/
+*.cache
+.mkdocs_cache/
+.zensical_cache/
+
+# Pasta local de anotações e saídas de árvore/comandos
+txt/
+*.txt
+estrutura
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+*.code-workspace
+
+# Python e ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Arquivos temporários e de sistema operacional
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credenciais, chaves e arquivos sensíveis em laboratórios
+.env
+*.pem
+*.key
+*.ppk
+
+# Permite wordlists em .txt irem para o repositório
+!wordlists/
+!wordlists/*.txt
