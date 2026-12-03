@@ -1,6 +1,6 @@
 # Santander - Cibersegurança do Zero a Prática - DIO
 
-## Ética e Escopo
+## Ética e Escopo  e Atualização
 
 >  Todos os testes e simulações registrados nas atividades foram executadas exclusivamente em um ambiente virtualizado e isolado (*isolated lab*) com fins educacionais em auditoria de segurança (*security auditing*), no próprio pc.
 
