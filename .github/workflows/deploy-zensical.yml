@@ -1,0 +1,32 @@
+name: Deploy Zensical to gh-pages
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Install Zensical and ghp-import
+        run: |
+          python -m pip install --upgrade pip
+          pip install zensical ghp-import
+
+      - name: Build site with Zensical
+        run: zensical build --clean
+
+      - name: Deploy site folder to gh-pages
+        run: ghp-import --branch gh-pages --force --no-jekyll --push site
