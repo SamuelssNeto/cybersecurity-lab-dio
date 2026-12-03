@@ -1,0 +1,35 @@
+
+
+1. Objetivo e Escopo: Uma frase resumindo o que será testado (ex.: Enumeração de diretórios e exploração de falha de upload no DVWA).
+2. Reconhecimento (Recon): Comandos de descoberta de portas, serviços e versões (nmap, gobuster, whatweb).
+3. Análise de Vulnerabilidade: Identificação da falha específica encontrada (ex.: Versão desatualizada do Apache ou CVE-XXXX-XXXX).
+4. Exploração (Exploitation): O passo a passo exato, payloads utilizados e evidência de acesso (print ou saída do terminal).
+5. Pós-Exploração / Impacto: O que foi possível acessar após entrar (ex.: leitura do /etc/passwd, escalonamento de privilégio).
+6. Mitigação (Opcional, mas ótimo para portfólio): Como corrigir a falha explorada (ex.: sanitização de inputs, atualização de pacote).
+
+
+
+
+As Etapas da Metodologia (Na Teoria vs. No Seu Lab)
+
+
+Fase da Metodologia	O que é na Teoria (Mundo Real)	Entra no Lab (Metasploitable 2)?	Justificativa para a Documentação
+1. Pré-Engajamento	Definição de regras, contrato legal, escopo e limites do teste com o cliente.	Sim (Adaptado)	Definido na seção Ambiente (IPs autorizados na rede isolada 192.168.56.0/24).
+2. Reconhecimento Passivo (OSINT)	Coleta de informações públicas na internet (Google, WHOIS, LinkedIn, vazamentos) sem tocar no alvo.	Não se aplica	O alvo é uma máquina virtual local isolada, sem domínio público, presença na web ou funcionários.
+3. Varredura e Enumeração	Descoberta ativa de hosts, portas abertas, serviços, versões e vulnerabilidades (Nmap, Nikto).	Sim (Foco inicial)	Ponto de partida técnico do laboratório para mapear a superfície de ataque do alvo.
+4. Análise de Vulnerabilidades	Cruzamento das versões encontradas com bancos de falhas conhecidas (CVEs, SearchSploit).	Sim	Identificação de serviços desatualizados e brechas críticas (ex.: vsftpd 2.3.4, Samba).
+5. Exploração (Exploitation)	Execução do ataque real para ganhar acesso ao sistema (Metasploit, scripts manuais).	Sim	Validação prática das falhas encontradas para obtenção de shell/acesso.
+6. Pós-Exploração	Escalação de privilégios (root), busca por dados sensíveis e movimentação lateral na rede.	Sim (Parcial)	Inclui escalação de privilégios local, mas omite movimentação lateral caso haja apenas 1 alvo.
+7. Relatório e Remediação	Documentação das evidências, classificação de risco e recomendações de correção.	Sim (O próprio doc)	Consolidação de tudo o que foi feito e como mitigar cada falha explorada.
+
+
+
+Como escrever isso na introdução do seu projeto
+
+Você pode colocar um bloco curto logo no início da seção de Laboratórios deixando essa regra clara para quem for ler:
+Nota Metodológica: Este laboratório segue as diretrizes do padrão PTES. Por tratar-se de um ambiente controlado e offline (Metasploitable 2), a etapa de Reconhecimento Passivo (OSINT) foi omitida do escopo, iniciando-se a execução diretamente na fase de Varredura e Enumeração Ativa.
+Você gostaria que eu montasse o template completo em Markdown unindo:
+• Essa tabela metodológica na introdução
+• Os blocos práticos (Varredura, Análise, Exploração, Pós-Exploração e Mitigação) prontos para você preencher com os seus comandos?
+
+Na prática profissional, esse plano com as diretrizes de ataque segue metodologias padrão de mercado, como o PTES (Penetration Testing Execution Standard) ou as Fases do Hacking Ético.

@@ -1,0 +1,266 @@
+/* 1. Expande a largura total da área útil da página (padrão: 61rem) */
+.md-grid {
+  max-width: 90rem !important;
+}
+
+.md-main__inner {
+  margin-top: 0 !important;
+}
+
+html.md-sidebar-auto--primary .md-content > .md-content__inner {
+  margin-left: var(--md-sidebar-auto-article-inset, 0px) !important;
+}
+
+.md-header__source {
+  width: 95px;
+  margin-left: 0 !important;
+}
+
+.md-header__source > .md-source {
+  width: 95px;
+}
+
+.md-header__source > .md-source > .md-source__repository {
+  width: 95px;
+  max-width: 100%;
+}
+
+form.md-header__option > label.md-header__button.md-icon {
+  padding-right: 0;
+}
+
+.md-header .md-search {
+  left: 4px;
+  width: 170px;
+}
+
+.md-header .md-search__button {
+  width: 100%;
+}
+
+/* 2. Define a largura do Índice da direita (já aparece a partir de 60em / 960px) */
+@media screen and (min-width: 60em) {
+  .md-sidebar--secondary,
+  .md-sidebar--secondary .md-sidebar__scrollwrap {
+    width: 300px !important;
+  }
+
+  .md-sidebar--secondary .md-sidebar__inner,
+  .md-sidebar--secondary .md-nav--secondary,
+  .md-sidebar--secondary .md-nav__list,
+  .md-sidebar--secondary .md-nav__item {
+    width: 100%;
+  }
+
+  .md-sidebar--secondary .md-sidebar__inner {
+    padding-right: 0 !important;
+  }
+
+  .md-sidebar--secondary .md-nav__link {
+    width: 100%;
+    min-width: 0;
+    margin-inline: 0;
+  }
+
+  .md-sidebar--secondary .md-nav__link .md-ellipsis {
+    width: calc(100% + 1.2rem);
+    min-width: 0;
+    margin-inline: -0.6rem;
+    padding-inline: 0.6rem;
+  }
+
+  .md-sidebar--secondary .md-nav__link .md-typeset {
+    display: block;
+    width: calc(100% + 1.2rem);
+    max-width: none;
+    margin-inline: -0.6rem;
+    padding-inline: 0.6rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+/* 3. Mantém a navegação esquerda dimensionada a partir de 60em (960px) */
+@media screen and (min-width: 60em) {
+  .md-sidebar--primary,
+  .md-sidebar--primary .md-sidebar__scrollwrap {
+    width: 250px !important;
+  }
+
+  .md-sidebar--primary .md-sidebar__inner {
+    width: 100%;
+    padding-right: 0 !important;
+  }
+
+  .md-sidebar--primary .md-nav--primary,
+  .md-sidebar--primary .md-nav__list,
+  .md-sidebar--primary .md-nav__item {
+    width: 100%;
+  }
+
+  .md-sidebar--primary .md-nav--primary {
+    margin-inline: 0;
+  }
+
+  .md-sidebar--primary .md-nav__link {
+    width: 100%;
+    min-width: 0;
+    margin-inline: 0;
+  }
+
+  .md-sidebar--primary .md-nav__link .md-ellipsis {
+    min-width: 0;
+  }
+}
+
+@media screen and (min-width: 60em) {
+  .md-sidebar--primary .md-nav__item > .md-nav > .md-nav__list,
+  .md-sidebar--secondary .md-nav__item > .md-nav > .md-nav__list {
+    width: calc(100% - 0.6rem);
+  }
+}
+
+.md-sidebar-edge-button {
+  display: none;
+}
+
+@media screen and (min-width: 76.25em) and (hover: hover) and (pointer: fine) {
+  .md-sidebar--primary,
+  .md-sidebar--secondary {
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .md-sidebar-edge-button {
+    display: grid;
+    position: absolute;
+    top: 0.25rem;
+    z-index: 6;
+    width: 18px;
+    height: 18px;
+    place-items: center;
+    padding: 0;
+    appearance: none;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--md-default-fg-color);
+    cursor: pointer;
+  }
+
+  .md-sidebar-edge-button--primary {
+    right: 0.25rem;
+  }
+
+  .md-sidebar-edge-button--secondary {
+    left: 0.25rem;
+  }
+
+  .md-sidebar-edge-button svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+  }
+
+  .md-sidebar-edge-button--secondary svg {
+    position: relative;
+    left: 1px;
+  }
+
+  .md-sidebar-edge-button__pin {
+    transform: scale(1.5);
+    transform-origin: center;
+  }
+
+  .md-sidebar-edge-button:hover,
+  .md-sidebar-edge-button:focus-visible {
+    color: var(--md-accent-fg-color);
+  }
+
+  .md-sidebar-edge-button:focus-visible {
+    outline: 2px solid var(--md-accent-fg-color);
+    outline-offset: 2px;
+  }
+
+  .md-sidebar--primary {
+    transform: translateX(0);
+  }
+
+  .md-sidebar--secondary {
+    transform: translateX(0);
+  }
+
+  html.md-sidebar-auto--primary .md-sidebar--primary,
+  html.md-sidebar-auto--secondary .md-sidebar--secondary {
+    position: fixed !important;
+    top: 2.4rem;
+    bottom: 0;
+    height: auto !important;
+    z-index: 3;
+    background-color: var(--md-default-bg-color);
+    box-shadow: 0 0.2rem 0.8rem #0003;
+  }
+
+  html.md-sidebar-auto--primary .md-sidebar--primary {
+    left: 0;
+    transform: translateX(calc(-100% + 0.5rem));
+  }
+
+  html.md-sidebar-auto--primary.md-sidebar-hover--primary .md-sidebar--primary,
+  html.md-sidebar-auto--primary .md-sidebar--primary:focus-within {
+    transform: translateX(0);
+  }
+
+  html.md-sidebar-auto--secondary .md-sidebar--secondary {
+    right: 0;
+    transform: translateX(calc(100% - 0.5rem));
+  }
+
+  html.md-sidebar-auto--secondary.md-sidebar-hover--secondary .md-sidebar--secondary,
+  html.md-sidebar-auto--secondary .md-sidebar--secondary:focus-within {
+    transform: translateX(0);
+  }
+}
+
+@media screen and (min-width: 1248px) {
+  html.md-sidebar-auto--primary {
+    --md-sidebar-auto-article-inset: 25px;
+  }
+}
+
+@media screen and (min-width: 1344px) {
+  html.md-sidebar-auto--primary {
+    --md-sidebar-auto-article-inset: 50px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  html.md-sidebar-auto--primary {
+    --md-sidebar-auto-article-inset: 75px;
+  }
+}
+
+@media screen and (min-width: 1536px) {
+  html.md-sidebar-auto--primary {
+    --md-sidebar-auto-article-inset: 100px;
+  }
+}
+
+@media screen and (min-width: 1632px) {
+  html.md-sidebar-auto--primary {
+    --md-sidebar-auto-article-inset: 125px;
+  }
+}
+
+@media screen and (min-width: 1728px) {
+  html.md-sidebar-auto--primary {
+    --md-sidebar-auto-article-inset: 150px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-sidebar--primary,
+  .md-sidebar--secondary {
+    transition: none;
+  }
+}

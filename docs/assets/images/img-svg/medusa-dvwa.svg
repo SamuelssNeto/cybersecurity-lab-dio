@@ -1,0 +1,63 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 757.9 522.3" width="757.9" height="522.3" id="me8f249__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-frame{fill:none;stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-header{fill:var(--m-group-hdr)}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-group{font-size:12px;font-weight:600}.mercat .t-edge{font-size:11px;font-weight:400}.mercat .m-rt-bold{font-weight:700}.mercat .m-rt-regular{font-weight:400}</style>
+  <style data-mercat-style="theme-light">#me8f249__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-hdr:#f4f4f4;--m-group-text:#1f1f1f;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#me8f249__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-hdr:#292929;--m-group-text:#e3e3e3;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#me8f249__root .m-node .flowchart-divider,#me8f249__root .m-group .flowchart-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#me8f249__root .m-group&gt;.m-shape{stroke:none}#me8f249__root .m-group&gt;.m-header{fill:var(--m-group-hdr);stroke:none}#me8f249__root .m-label.flowchart-subgraph-title{fill:var(--m-text-sec);font-size:12px;font-weight:600}</style>
+  <style data-mercat-style="diagram">#me8f249__root .m-s0 .m-shape,#me8f249__root .m-s0 .m-path{fill:#fff3cd;stroke:#936f00;stroke-width:2px}#me8f249__root .m-s1 .m-shape,#me8f249__root .m-s1 .m-path{fill:#d4edda;stroke:#1e7d34;stroke-width:2px}#me8f249__root .m-s2 .m-shape,#me8f249__root .m-s2 .m-path{fill:#f8d7da;stroke:#dc3545;stroke-width:2px}#me8f249__root #me8f249__group__Windows &gt; .m-shape,#me8f249__root #me8f249__group__Windows &gt; .m-path{fill:#f8f9fa}#me8f249__root #me8f249__group__Windows &gt; .m-frame{stroke:#343a40;stroke-width:3px}#me8f249__root #me8f249__group__Windows &gt; .m-header{fill:#f8f9fa}#me8f249__root #me8f249__group__Windows &gt; .flowchart-divider{stroke:#343a40;stroke-width:3px}#me8f249__root #me8f249__group__Docker_5fEnv &gt; .m-shape,#me8f249__root #me8f249__group__Docker_5fEnv &gt; .m-path{fill:#e8f4f8}#me8f249__root #me8f249__group__Docker_5fEnv &gt; .m-frame{stroke:#0a89b2;stroke-width:2px}#me8f249__root #me8f249__group__Docker_5fEnv &gt; .m-header{fill:#e8f4f8}#me8f249__root #me8f249__group__Docker_5fEnv &gt; .flowchart-divider{stroke:#0a89b2;stroke-width:2px}#me8f249__root #me8f249__group__VBox_5fEnv &gt; .m-shape,#me8f249__root #me8f249__group__VBox_5fEnv &gt; .m-path{fill:#eef2f7}#me8f249__root #me8f249__group__VBox_5fEnv &gt; .m-frame{stroke:#183a61;stroke-width:2px;stroke-dasharray:5,5}#me8f249__root #me8f249__group__VBox_5fEnv &gt; .m-header{fill:#eef2f7}#me8f249__root #me8f249__group__VBox_5fEnv &gt; .flowchart-divider{stroke:#183a61;stroke-width:2px;stroke-dasharray:5,5}#me8f249__root.dark .m-s0 .m-shape,#me8f249__root.dark .m-s0 .m-path{fill:#6a5209;stroke:#ffc107}#me8f249__root.dark .m-s1 .m-shape,#me8f249__root.dark .m-s1 .m-path{fill:#254c2e;stroke:#28a745}#me8f249__root.dark .m-s2 .m-shape,#me8f249__root.dark .m-s2 .m-path{fill:#5c171d;stroke:#e56774}#me8f249__root.dark #me8f249__group__Windows &gt; .m-shape,#me8f249__root.dark #me8f249__group__Windows &gt; .m-path{fill:#273c51}#me8f249__root.dark #me8f249__group__Windows &gt; .m-frame{stroke:#606b76}#me8f249__root.dark #me8f249__group__Windows &gt; .m-header{fill:#273c51}#me8f249__root.dark #me8f249__group__Windows &gt; .flowchart-divider{stroke:#606b76;stroke-width:1px}#me8f249__root.dark #me8f249__group__Docker_5fEnv &gt; .m-shape,#me8f249__root.dark #me8f249__group__Docker_5fEnv &gt; .m-path{fill:#204855}#me8f249__root.dark #me8f249__group__Docker_5fEnv &gt; .m-frame{stroke:#0db7ed}#me8f249__root.dark #me8f249__group__Docker_5fEnv &gt; .m-header{fill:#204855}#me8f249__root.dark #me8f249__group__Docker_5fEnv &gt; .flowchart-divider{stroke:#0db7ed;stroke-width:1px}#me8f249__root.dark #me8f249__group__VBox_5fEnv &gt; .m-shape,#me8f249__root.dark #me8f249__group__VBox_5fEnv &gt; .m-path{fill:#263950}#me8f249__root.dark #me8f249__group__VBox_5fEnv &gt; .m-frame{stroke:#508dd4}#me8f249__root.dark #me8f249__group__VBox_5fEnv &gt; .m-header{fill:#263950}#me8f249__root.dark #me8f249__group__VBox_5fEnv &gt; .flowchart-divider{stroke:#508dd4;stroke-width:1px}</style>
+  <g class="mercat mercat-flowchart">
+    <defs>
+      <marker id="me8f249__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g>
+      <g class="m-node m-group" id="me8f249__group__Windows" data-role="container">
+        <rect x="20" y="20" width="717.9" height="482.3" rx="6" ry="6" class="m-shape"/>
+        <path d="M 20 26 Q 20 20, 26 20 L 731.9 20 Q 737.9 20, 737.9 26 L 737.9 48 L 20 48 Z" class="m-header"/>
+        <line x1="20" y1="48" x2="737.9" y2="48" class="flowchart-divider"/>
+        <rect x="20" y="20" width="717.9" height="482.3" rx="6" ry="6" class="m-frame"/>
+        <text x="32" y="34" class="m-label flowchart-subgraph-title t-group" text-anchor="start">💻 Host Físico: Windows (Ambiente Local Totalmente Isolado)</text>
+        <g class="m-node m-group" id="me8f249__group__Docker_5fEnv" data-role="container">
+          <rect x="40" y="343.6" width="267.54" height="138.7" rx="6" ry="6" class="m-shape"/>
+          <path d="M 40 349.6 Q 40 343.6, 46 343.6 L 301.54 343.6 Q 307.54 343.6, 307.54 349.6 L 307.54 371.6 L 40 371.6 Z" class="m-header"/>
+          <line x1="40" y1="371.6" x2="307.54" y2="371.6" class="flowchart-divider"/>
+          <rect x="40" y="343.6" width="267.54" height="138.7" rx="6" ry="6" class="m-frame"/>
+          <text x="52" y="357.6" class="m-label flowchart-subgraph-title t-group" text-anchor="start">🐳 Docker Desktop / Engine</text>
+        </g>
+        <g class="m-node m-group" id="me8f249__group__VBox_5fEnv" data-role="container">
+          <rect x="40" y="68" width="677.9" height="155.6" rx="6" ry="6" class="m-shape"/>
+          <path d="M 40 74 Q 40 68, 46 68 L 711.9 68 Q 717.9 68, 717.9 74 L 717.9 96 L 40 96 Z" class="m-header"/>
+          <line x1="40" y1="96" x2="717.9" y2="96" class="flowchart-divider"/>
+          <rect x="40" y="68" width="677.9" height="155.6" rx="6" ry="6" class="m-frame"/>
+          <text x="52" y="82" class="m-label flowchart-subgraph-title t-group" text-anchor="start">📦 Oracle VM VirtualBox — Rede Host-Only (192.168.56.0/24)</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="me8f249__edge__Kali__Docker__0" data-role="connector">
+        <path d="M 197.76 203.6 L 197.76 390.25" class="m-path" marker-end="url(#me8f249__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="me8f249__edge__Kali__Meta__0" data-role="connector">
+        <path d="M 335.52 159.8 L 454.17 159.8" class="m-path" marker-end="url(#me8f249__mk-arrow)"/>
+      </g>
+      <g class="m-node m-node--rect m-s0" id="me8f249__node__Docker" data-role="vertex">
+        <rect x="60" y="391.6" width="227.54" height="70.7" class="m-shape"/>
+        <text x="173.77" y="426.95" class="m-label t-label" text-anchor="middle"><tspan x="173.77" dy="-16.9px" class="m-rt-bold">Container: web-dvwa</tspan><tspan x="173.77" dy="16.9px" class="m-rt-regular">Imagem: vulnerables/web-dvwa</tspan><tspan x="173.77" dy="16.9px" class="m-rt-regular">Bind: 192.168.56.1:80 (HTTP)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s1" id="me8f249__node__Kali" data-role="vertex">
+        <rect x="60" y="116" width="275.52" height="87.6" class="m-shape"/>
+        <text x="197.76" y="159.8" class="m-label t-label" text-anchor="middle"><tspan x="197.76" dy="-25.35px" class="m-rt-bold">VM: samuelkalilinux</tspan><tspan x="197.76" dy="16.9px" class="m-rt-regular">OS: Kali Linux (Atacante)</tspan><tspan x="197.76" dy="16.9px" class="m-rt-regular">IP: 192.168.56.10</tspan><tspan x="197.76" dy="16.9px" class="m-rt-regular">Ferramentas: Medusa, smbclient, Nmap</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s2" id="me8f249__node__Meta" data-role="vertex">
+        <rect x="455.52" y="116" width="242.38" height="87.6" class="m-shape"/>
+        <text x="576.71" y="159.8" class="m-label t-label" text-anchor="middle"><tspan x="576.71" dy="-25.35px" class="m-rt-bold">VM: metasploitable2</tspan><tspan x="576.71" dy="16.9px" class="m-rt-regular">OS: Linux Legado (Alvo)</tspan><tspan x="576.71" dy="16.9px" class="m-rt-regular">IP: 192.168.56.25</tspan><tspan x="576.71" dy="16.9px" class="m-rt-regular">Serviços: SMB (139/445), FTP (21)</tspan></text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="139.46" y="296.45" width="116.6" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="197.76" y="307.6" class="m-label t-edge" text-anchor="middle">1. HTTP Brute Force</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="287.82" y="148.65" width="215.39" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="395.52" y="159.8" class="m-label t-edge" text-anchor="middle">2. Enumeração &amp; Brute Force SMB/FTP</text>
+      </g>
+    </g>
+  </g>
+</svg>
